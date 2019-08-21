@@ -47,7 +47,7 @@ This should compile the executables. You will end up with three binaries in the 
 Building on Windows is slightly more complicated. You will need Visual Studio installed (this has been tested on VS 2008). You will also need Boost installed, which consists of two parts:
 * The Boost headers, which you just need to put in an accessible folder and configure Visual Studio to be able to find them
 * The Boost compiled modules, of which the //date_time// module only is needed to perform accurate cross platform timing measurements. Instead of compiling all of Boost yourself (which may not be trivial) you can:
-** (Easy, Big Download) Use the free //boostpro computing// [[http://www.boostpro.com/download/|Binary Installer for Visual C++]] to install all of boost. This will also configure Visual Studio for boost. 
+** (Easy, Big Download) Use the free //boostpro computing// [[http://www.boostpro.com/download|Binary Installer for Visual C++]] to install all of boost. This will also configure Visual Studio for boost.
 ** (Smaller Download) Get the appropriate pre-built binary library for your environment from the [[http://sourceforge.net/projects/boost/files/boost-binaries|//boost-binaries// SourceForce folder]]. Select the latest version's folder and get the zip file of the form //libboost_date_time-vc**##**-**##**-1_46_1.zip// which is appropriate for your system. Extract the //.lib// file from the archive and provide it to the linker.
 
 
