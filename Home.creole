@@ -17,4 +17,4 @@ In this work, we describe the algorithm and the accompanying data structure that
 
 A draft version of the accepted paper is available on [[http://arxiv.org/abs/1103.0116|arXiv]].
 
-Detailed [[Installation|building and running instructions]] are also provided. 
+Detailed [[installation]] and running instructions are also provided. 
